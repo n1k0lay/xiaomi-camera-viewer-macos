@@ -2,11 +2,11 @@
 
 # Камеры Mi — просмотр камер Xiaomi на Mac
 
-[English](README.md) · macOS 15+ · Apple Silicon (M1+) · **v0.1.5** · [История изменений](CHANGELOG.ru.md) · [Сайт](https://n1k0lay.github.io/xiaomi-camera-viewer-macos/ru.html)
+[English](README.md) · macOS 15+ · Apple Silicon (M1+) · **v0.1.6** · [История изменений](CHANGELOG.ru.md) · [Сайт](https://n1k0lay.github.io/xiaomi-camera-viewer-macos/ru.html)
 
 Смотрите видео с Xiaomi C701 и Mi 360° друг под другом, рядом или выводите камеры поверх рабочих окон. Если в комнате станет громко, волна под видео вырастет даже при выключенном звуке. Повернуть камеру можно прямо с Mac.
 
-<p align="center"><a href="https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.5/MiCameras-0.1.5-arm64.dmg"><img alt="Скачать для Mac" src="https://img.shields.io/badge/Скачать%20для%20Mac-DMG%20%C2%B7%2022%20MB-ef741d?style=for-the-badge&logo=apple&logoColor=white"></a></p>
+<p align="center"><a href="https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.6/MiCameras-0.1.6-arm64.dmg"><img alt="Скачать для Mac" src="https://img.shields.io/badge/Скачать%20для%20Mac-DMG%20%C2%B7%2022%20MB-ef741d?style=for-the-badge&logo=apple&logoColor=white"></a></p>
 
 ![Xiaomi C701 and Mi 360° on macOS](assets/home.png)
 
@@ -16,7 +16,7 @@
 
 ## Как подключить камеры Xiaomi к Mac
 
-1. [Скачайте DMG](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.5/MiCameras-0.1.5-arm64.dmg). Нужен Mac с Apple Silicon (M1 и новее) и macOS 15 или новее.
+1. [Скачайте DMG](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.6/MiCameras-0.1.6-arm64.dmg). Нужен Mac с Apple Silicon (M1 и новее) и macOS 15 или новее.
 2. Перетащите «Камеры Mi» в «Программы», извлеките образ и откройте приложение.
 3. У сборки локальная подпись без нотариальной проверки Apple. Если macOS не может проверить разработчика, убедитесь, что доверяете источнику, и воспользуйтесь [инструкцией Apple](https://support.apple.com/ru-ru/102445).
 4. Подключите Mac к локальной сети камер. Разрешите доступ к сети, войдите в аккаунт Xiaomi и выберите тот же регион дома, что в Xiaomi Home.
@@ -35,9 +35,12 @@ go2rtc и FFmpeg уже встроены. Приложение хранит се
 ## Возможности
 
 - В «Моём доме» камеры по умолчанию расположены друг под другом. Выберите «Рядом» в верхней панели, чтобы видеть последние события под видео. Приложение запоминает выбор.
-- В полноэкранном режиме панель управления плавно появляется и скрывается. Пока курсор на кнопках, панель остаётся видимой. Кнопка AirPlay оформлена в общем стиле.
+- На карточке камеры справа сверху расположены отдельное окно, AirPlay и полный экран. Справа снизу находятся поворот, микрофон и звук.
+- В полноэкранном режиме панель меняет прозрачность без смещения и остаётся видимой, пока курсор на кнопках.
 - Добавлена экспериментальная передача голоса на C701 и Mi 360°. После первого запроса доступа к микрофону снова зажмите кнопку и дождитесь красного индикатора. Отпустите кнопку, чтобы закончить. Воспроизведение на динамиках камер пока не проверено.
 - Одна или две камеры в режиме «Картинка в картинке». Окно можно спрятать за край экрана и вернуть обратно.
+- Потяните за край или угол плавающего окна, чтобы изменить размер без искажения видео. Курсор показывает направление. За середину можно перемещать окно.
+- В миниатюрах любого размера кнопки и название скрываются, когда вы уводите курсор. В самых узких окнах при наведении видны только кнопки.
 - Индикатор громкости для каждой камеры работает и при выключенном воспроизведении.
 - Пульт поворота и наклона камеры.
 - Журнал событий Xiaomi Home и уведомления macOS. При включённых уведомлениях приложение проверяет журнал каждые 20 секунд. Возможна задержка.
@@ -45,7 +48,7 @@ go2rtc и FFmpeg уже встроены. Приложение хранит се
 
 ## Обновления
 
-В версии 0.1.4 откройте «Настройки» → «Проверить обновления». Для более ранних версий скачайте DMG и замените приложение вручную.
+В версиях 0.1.4 и новее откройте «Настройки» → «Проверить обновления». Для более ранних версий скачайте DMG и замените приложение вручную.
 
 ## Почему Mac запрашивает разрешения
 
@@ -56,4 +59,4 @@ go2rtc и FFmpeg уже встроены. Приложение хранит се
 
 ## Компоненты
 
-[go2rtc 1.11.0](https://github.com/AlexxIT/go2rtc) · [FFmpeg 9.1](https://ffmpeg.org/) (LGPL 2.1+) · [FFmpeg source & build script](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.5/FFmpeg-9.1-source.tar.gz) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
+[go2rtc 1.11.0](https://github.com/AlexxIT/go2rtc) · [FFmpeg 9.1](https://ffmpeg.org/) (LGPL 2.1+) · [FFmpeg source & build script](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.6/FFmpeg-9.1-source.tar.gz) · [Third-party notices](THIRD-PARTY-NOTICES.txt)

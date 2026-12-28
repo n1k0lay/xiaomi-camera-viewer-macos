@@ -2,6 +2,13 @@
 
 [Русская версия](CHANGELOG.ru.md) · [Download the latest release](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/latest)
 
+## [0.1.6](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/tag/v0.1.6) · 2026-12-28
+
+- Drag an edge or corner to resize a floating window while preserving the video aspect ratio. The cursor shows the resize direction. Drag the center to move the window.
+- At every floating window size, controls and camera names hide when the pointer leaves. In the narrowest windows, hovering reveals only the buttons.
+- Camera cards group pop-out, AirPlay and full screen at the top right. Pan and tilt, microphone and sound sit at the bottom right.
+- Full-screen controls fade in place and stay visible while the pointer is over them.
+
 ## [0.1.5](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/tag/v0.1.5) · 2026-12-28
 
 - Home now stacks the two cameras by default. Choose Side by Side in the toolbar to see recent events below the feeds. The app remembers your choice.
