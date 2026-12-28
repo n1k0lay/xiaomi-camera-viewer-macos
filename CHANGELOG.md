@@ -2,6 +2,13 @@
 
 [Русская версия](CHANGELOG.ru.md) · [Download the latest release](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/latest)
 
+## [0.1.5](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/tag/v0.1.5) · 2026-12-28
+
+- Home now stacks the two cameras by default. Choose Side by Side in the toolbar to see recent events below the feeds. The app remembers your choice.
+- Full-screen controls fade in and out and stay visible while the pointer is over them. The AirPlay button matches the other controls.
+- Experimental push-to-talk for C701 and Mi 360°. After granting microphone access, hold the button again and wait for the red indicator. Release to stop. Playback through the camera speakers has not yet been verified.
+- Mi 360° now attempts to recover automatically if the picture shrinks into a corner against a green background.
+
 ## [0.1.4](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/tag/v0.1.4) · 2026-12-28
 
 ### Changed
