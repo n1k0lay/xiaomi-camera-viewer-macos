@@ -2,11 +2,11 @@
 
 # Камеры Mi — просмотр камер Xiaomi на Mac
 
-[English](README.md) · macOS 15+ · Intel & Apple Silicon · **Beta 0.1.0**
+[English](README.md) · macOS 15+ · Intel & Apple Silicon · **v0.1.0** · [Сайт](https://n1k0lay.github.io/xiaomi-camera-viewer-macos/ru.html)
 
 Смотрите видео с Xiaomi C701 и Mi 360° рядом или выводите камеры поверх рабочих окон. Если в комнате станет громко, волна под видео вырастет даже при выключенном звуке. Повернуть камеру можно прямо с Mac.
 
-<p align="center"><a href="https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0-beta.1/MiCameras-0.1.0-beta.1-universal.dmg"><img alt="Скачать для Mac" src="https://img.shields.io/badge/Скачать%20для%20Mac-DMG%20%C2%B7%2043%20MB-ef741d?style=for-the-badge&logo=apple&logoColor=white"></a></p>
+<p align="center"><a href="https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0/MiCameras-0.1.0-universal.dmg"><img alt="Скачать для Mac" src="https://img.shields.io/badge/Скачать%20для%20Mac-DMG%20%C2%B7%2043%20MB-ef741d?style=for-the-badge&logo=apple&logoColor=white"></a></p>
 
 ![Xiaomi C701 and Mi 360° on macOS](assets/home.png)
 
@@ -16,7 +16,7 @@
 
 ## Как подключить камеры Xiaomi к Mac
 
-1. [Скачайте DMG](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0-beta.1/MiCameras-0.1.0-beta.1-universal.dmg). Один файл подходит для Intel и Apple Silicon с macOS 15 и новее.
+1. [Скачайте DMG](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0/MiCameras-0.1.0-universal.dmg). Один файл подходит для Intel и Apple Silicon с macOS 15 и новее.
 2. Перетащите «Камеры Mi» в «Программы», извлеките образ и откройте приложение.
 3. У сборки локальная подпись без нотариальной проверки Apple. Если macOS не может проверить разработчика, убедитесь, что доверяете источнику, и воспользуйтесь [инструкцией Apple](https://support.apple.com/ru-ru/102445).
 4. Подключите Mac к локальной сети камер. Разрешите доступ к сети, войдите в аккаунт Xiaomi и выберите тот же регион дома, что в Xiaomi Home.
@@ -51,4 +51,4 @@ go2rtc и FFmpeg уже встроены. Приложение хранит се
 
 ## Компоненты
 
-[go2rtc 1.11.0](https://github.com/AlexxIT/go2rtc) · [FFmpeg 9.1](https://ffmpeg.org/) (LGPL 2.1+) · [FFmpeg source & build script](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0-beta.1/FFmpeg-9.1-source.tar.gz) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
+[go2rtc 1.11.0](https://github.com/AlexxIT/go2rtc) · [FFmpeg 9.1](https://ffmpeg.org/) (LGPL 2.1+) · [FFmpeg source & build script](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0/FFmpeg-9.1-source.tar.gz) · [Third-party notices](THIRD-PARTY-NOTICES.txt)

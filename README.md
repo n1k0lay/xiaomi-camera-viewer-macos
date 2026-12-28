@@ -2,11 +2,11 @@
 
 # Xiaomi Camera Viewer for Mac
 
-[Русская версия](README.ru.md) · macOS 15+ · Intel & Apple Silicon · **Beta 0.1.0**
+[Русская версия](README.ru.md) · macOS 15+ · Intel & Apple Silicon · **v0.1.0** · [Website](https://n1k0lay.github.io/xiaomi-camera-viewer-macos/)
 
 Watch your Xiaomi C701 and Mi 360° cameras side by side on macOS. Keep one or both live feeds in floating windows while you work, see when the room gets loud even with audio muted, and pan or tilt the cameras from your Mac.
 
-<p align="center"><a href="https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0-beta.1/MiCameras-0.1.0-beta.1-universal.dmg"><img alt="Download for Mac" src="https://img.shields.io/badge/Download%20for%20Mac-DMG%20%C2%B7%2043%20MB-ef741d?style=for-the-badge&logo=apple&logoColor=white"></a></p>
+<p align="center"><a href="https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0/MiCameras-0.1.0-universal.dmg"><img alt="Download for Mac" src="https://img.shields.io/badge/Download%20for%20Mac-DMG%20%C2%B7%2043%20MB-ef741d?style=for-the-badge&logo=apple&logoColor=white"></a></p>
 
 ![Xiaomi C701 and Mi 360° on macOS](assets/home.png)
 
@@ -16,7 +16,7 @@ Watch your Xiaomi C701 and Mi 360° cameras side by side on macOS. Keep one or b
 
 ## Download and install
 
-1. [Download the Universal DMG](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0-beta.1/MiCameras-0.1.0-beta.1-universal.dmg) for Intel and Apple Silicon. Requires macOS 15 or later.
+1. [Download the Universal DMG](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0/MiCameras-0.1.0-universal.dmg) for Intel and Apple Silicon. Requires macOS 15 or later.
 2. Drag **Камеры Mi** to Applications, eject the disk image, then launch the app.
 3. The app is locally signed and has not been notarized by Apple. If macOS cannot verify the developer, check the source of your download and follow [Apple’s instructions](https://support.apple.com/en-us/102445) if you trust the app.
 4. Connect your Mac to the cameras’ local network, allow local network access and sign in with the same account and home region you use in Xiaomi Home.
@@ -48,4 +48,4 @@ Gatekeeper may ask you to confirm the locally signed app. Local network access i
 
 ## Components
 
-[go2rtc 1.11.0](https://github.com/AlexxIT/go2rtc) · [FFmpeg 9.1](https://ffmpeg.org/) (LGPL 2.1+) · [FFmpeg source & build script](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0-beta.1/FFmpeg-9.1-source.tar.gz) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
+[go2rtc 1.11.0](https://github.com/AlexxIT/go2rtc) · [FFmpeg 9.1](https://ffmpeg.org/) (LGPL 2.1+) · [FFmpeg source & build script](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0/FFmpeg-9.1-source.tar.gz) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
