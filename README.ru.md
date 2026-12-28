@@ -2,11 +2,11 @@
 
 # Камеры Mi — просмотр камер Xiaomi на Mac
 
-[English](README.md) · macOS 15+ · Intel & Apple Silicon · **v0.1.0** · [Сайт](https://n1k0lay.github.io/xiaomi-camera-viewer-macos/ru.html)
+[English](README.md) · macOS 15+ · Apple Silicon (M1+) · **v0.1.4** · [История изменений](CHANGELOG.ru.md) · [Сайт](https://n1k0lay.github.io/xiaomi-camera-viewer-macos/ru.html)
 
 Смотрите видео с Xiaomi C701 и Mi 360° рядом или выводите камеры поверх рабочих окон. Если в комнате станет громко, волна под видео вырастет даже при выключенном звуке. Повернуть камеру можно прямо с Mac.
 
-<p align="center"><a href="https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0/MiCameras-0.1.0-universal.dmg"><img alt="Скачать для Mac" src="https://img.shields.io/badge/Скачать%20для%20Mac-DMG%20%C2%B7%2043%20MB-ef741d?style=for-the-badge&logo=apple&logoColor=white"></a></p>
+<p align="center"><a href="https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.4/MiCameras-0.1.4-arm64.dmg"><img alt="Скачать для Mac" src="https://img.shields.io/badge/Скачать%20для%20Mac-DMG%20%C2%B7%2022%20MB-ef741d?style=for-the-badge&logo=apple&logoColor=white"></a></p>
 
 ![Xiaomi C701 and Mi 360° on macOS](assets/home.png)
 
@@ -16,7 +16,7 @@
 
 ## Как подключить камеры Xiaomi к Mac
 
-1. [Скачайте DMG](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0/MiCameras-0.1.0-universal.dmg). Один файл подходит для Intel и Apple Silicon с macOS 15 и новее.
+1. [Скачайте DMG](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.4/MiCameras-0.1.4-arm64.dmg). Нужен Mac с Apple Silicon (M1 и новее) и macOS 15 или новее.
 2. Перетащите «Камеры Mi» в «Программы», извлеките образ и откройте приложение.
 3. У сборки локальная подпись без нотариальной проверки Apple. Если macOS не может проверить разработчика, убедитесь, что доверяете источнику, и воспользуйтесь [инструкцией Apple](https://support.apple.com/ru-ru/102445).
 4. Подключите Mac к локальной сети камер. Разрешите доступ к сети, войдите в аккаунт Xiaomi и выберите тот же регион дома, что в Xiaomi Home.
@@ -34,13 +34,16 @@ go2rtc и FFmpeg уже встроены. Приложение хранит се
 
 ## Возможности
 
+- Полноэкранный просмотр и вывод камеры на телевизор через AirPlay в режиме расширенного дисплея.
 - Одна или две камеры в режиме «Картинка в картинке». Окно можно спрятать за край экрана и вернуть обратно.
 - Индикатор громкости для каждой камеры работает и при выключенном воспроизведении.
 - Пульт поворота и наклона камеры.
 - Журнал событий Xiaomi Home и уведомления macOS. При включённых уведомлениях приложение проверяет журнал каждые 20 секунд. Возможна задержка.
 - Статус трансляций в строке меню. Красная кнопка скрывает главное окно и оставляет камеры включёнными. Для выхода нажмите ⌘Q.
 
-Видео проверено на Apple Silicon. Вспомогательные программы Intel запускались через Rosetta. На физическом Mac с Intel приложение пока не проверялось.
+## Обновления
+
+Если у вас более ранняя версия, установите 0.1.4 вручную один раз. В дальнейшем используйте «Настройки» → «Проверить обновления».
 
 ## Почему Mac запрашивает разрешения
 
@@ -51,4 +54,4 @@ go2rtc и FFmpeg уже встроены. Приложение хранит се
 
 ## Компоненты
 
-[go2rtc 1.11.0](https://github.com/AlexxIT/go2rtc) · [FFmpeg 9.1](https://ffmpeg.org/) (LGPL 2.1+) · [FFmpeg source & build script](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.0/FFmpeg-9.1-source.tar.gz) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
+[go2rtc 1.11.0](https://github.com/AlexxIT/go2rtc) · [FFmpeg 9.1](https://ffmpeg.org/) (LGPL 2.1+) · [FFmpeg source & build script](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/download/v0.1.4/FFmpeg-9.1-source.tar.gz) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
