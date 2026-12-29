@@ -2,6 +2,11 @@
 
 [Русская версия](CHANGELOG.ru.md) · [Download the latest release](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/latest)
 
+## [0.1.7](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/tag/v0.1.7) · 2026-12-29
+
+- If video falls behind after a pause or network interruption, the player automatically skips ahead to a more recent frame. Playback speed and resolution stay the same.
+- The player checks the buffer when playback resumes and during viewing. When at least 1.1 seconds of video have accumulated, it can skip buffered frames. Corrections are spaced at least five seconds apart.
+
 ## [0.1.6](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/tag/v0.1.6) · 2026-12-28
 
 - Drag an edge or corner to resize a floating window while preserving the video aspect ratio. The cursor shows the resize direction. Drag the center to move the window.
