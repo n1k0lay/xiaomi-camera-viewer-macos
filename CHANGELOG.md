@@ -2,6 +2,13 @@
 
 [Русская версия](CHANGELOG.ru.md) · [Download the latest release](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/latest)
 
+## [0.1.8](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/tag/v0.1.8) · 2026-12-29
+
+- The audio waveform in floating windows uses less CPU. Video stays at its original resolution, so expanding the window keeps the camera connected. Network usage stays the same.
+- Fixed restart after updates. Starting with 0.1.8, the app closes its camera sessions and exits before the new version opens its window.
+
+Your previous version handles the upgrade to 0.1.8. If its window stays open after installation, quit with ⌘Q and reopen Камеры Mi from Applications.
+
 ## [0.1.7](https://github.com/n1k0lay/xiaomi-camera-viewer-macos/releases/tag/v0.1.7) · 2026-12-29
 
 - If video falls behind after a pause or network interruption, the player automatically skips ahead to a more recent frame. Playback speed and resolution stay the same.
